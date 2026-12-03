@@ -1,5 +1,7 @@
 {
   "name": "pocketwise",
   "type": "custom",
-  "integrations": {}
+  "integrations": {
+    "capacitor": {}
+  }
 }

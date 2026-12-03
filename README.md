@@ -31,4 +31,6 @@ ionic build
 
 The repository includes `ionic.config.json` and an `ionic:build` hook so the Ionic CLI recognizes this Vite-based Ionic React project and delegates production builds to Vite. You can also use `npm run build` directly.
 
-Ionic React is ready for web use. To package native iOS or Android apps, add Capacitor platforms after the web app is configured.
+The `ionic:serve` hook starts the Vite development server when you run `ionic serve`.
+
+Capacitor is configured to use Vite's `dist` output. Run `npm run build` before `npx cap sync` (or `ionic capacitor sync`). Add the iOS or Android platform package and native project when you're ready to target that platform.
